@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://demo.file-viewer.app">在线 Demo</a> ·
+  <a href="https://73hi.com/preview-any-file-online-free.html">在线 Demo</a> ·
   <a href="https://flutter.file-viewer.app">Flutter SDK（开发预览）</a> ·
   <a href="https://chromewebstore.google.com/detail/bdijnbembndjaoeejnfjiklfganmahne">Chrome 扩展</a> ·
   <a href="https://doc.file-viewer.app">文档</a> ·
@@ -45,7 +45,7 @@
 </p>
 
 <p align="center">
-  <a href="https://demo.file-viewer.app"><img src="docs/public/_media/file-viewer-demo-v3-zh.webp" width="920" alt="File Viewer 中文界面实录，展示 DOCX 季度报告、PPTX 放映、DWFx 图纸缩放和 GLB 模型旋转" /></a>
+  <a href="https://73hi.com/preview-any-file-online-free.html"><img src="docs/public/_media/file-viewer-demo-v3-zh.webp" width="920" alt="File Viewer 中文界面实录，展示 DOCX 季度报告、PPTX 放映、DWFx 图纸缩放和 GLB 模型旋转" /></a>
 </p>
 
 <p align="center">⭐ 如果 File Viewer 对你有帮助，欢迎<a href="https://github.com/flyfish-dev/file-viewer">点个 Star</a>。</p>
@@ -108,7 +108,7 @@
 
 ## 在线效果
 
-打开 [在线 Demo](https://demo.file-viewer.app/) 即可使用上图中的产品工作台，体验悬浮工具栏、从文件名展开的样例库、本地最近打开记录、明暗主题、移动端的“更多”入口，以及仅在文档容器内滚动的沉浸画布。内置样例覆盖 Word、Excel、二进制 PPT、PPTX、PDF/OFD、DWG、STEP、压缩包、邮件和其余已注册矩阵。也可以上传脱敏文件或粘贴 URL。
+打开 [在线 Demo](https://73hi.com/preview-any-file-online-free.html) 体验文件预览。
 
 [狐狸模型作者与许可](https://demo.file-viewer.app/example/licenses/fox/NOTICE.txt)。
 
@@ -132,7 +132,7 @@
 
 这个项目还在持续打磨，尤其需要真实业务文件来验证兼容性。
 
-如果文件渲染异常，请先在 [Demo](https://demo.file-viewer.app) 验证，再使用带标注说明的 [Bug 表单](https://github.com/flyfish-dev/file-viewer/issues/new?template=bug_report.yml) 或 [文件兼容性表单](https://github.com/flyfish-dev/file-viewer/issues/new?template=compatibility.yml)。所有 Bug 必须提供公开/脱敏样例、公开复现链接，或注明私有样例已发送到 `admin@flyfish.dev`；截图可以帮助对比，但不能替代样例。
+如果文件渲染异常，请先在 [Demo](https://73hi.com/preview-any-file-online-free.html) 验证，再使用带标注说明的 [Bug 表单](https://github.com/flyfish-dev/file-viewer/issues/new?template=bug_report.yml) 或 [文件兼容性表单](https://github.com/flyfish-dev/file-viewer/issues/new?template=compatibility.yml)。所有 Bug 必须提供公开/脱敏样例、公开复现链接，或注明私有样例已发送到 `admin@flyfish.dev`；截图可以帮助对比，但不能替代样例。
 
 如果这个方向刚好对你有用，也欢迎收藏项目。比起单纯 Star，我更希望收到真实场景下的兼容性反馈。
 
@@ -367,7 +367,7 @@ Vite 项目可额外安装 `@file-viewer/vite-plugin`，自动发现已安装 pr
 | --- | --- |
 | 官方网站 | [file-viewer.app](https://file-viewer.app) |
 | 官方文档 | [doc.file-viewer.app](https://doc.file-viewer.app) |
-| 在线 Demo | [demo.file-viewer.app](https://demo.file-viewer.app) |
+| 在线 Demo | [73hi.com](https://73hi.com/preview-any-file-online-free.html) |
 | 文档比对 Demo | [demo.file-viewer.app/compare.html](https://demo.file-viewer.app/compare.html) |
 | Release 下载 | [github.com/flyfish-dev/file-viewer/releases](https://github.com/flyfish-dev/file-viewer/releases) |
 | Docker 镜像 | `flyfishdev/file-viewer:latest` |

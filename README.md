@@ -11,7 +11,7 @@
   <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a>
 </p>
 <p align="center">
-  <a href="https://demo.file-viewer.app/">Live demo</a> ·
+  <a href="https://73hi.com/preview-any-file-online-free.html">Live demo</a> ·
   <a href="https://doc.file-viewer.app/">Documentation</a> ·
   <a href="https://flutter.file-viewer.app/en/">Flutter SDK (preview)</a> ·
   <a href="https://chromewebstore.google.com/detail/bdijnbembndjaoeejnfjiklfganmahne">Chrome extension</a> ·
@@ -31,7 +31,7 @@
   <a href="https://github.com/sponsors/wybaby168"><img src="https://img.shields.io/badge/sponsor-GitHub-ea4aaa?logo=githubsponsors" alt="GitHub Sponsors"></a>
 </p>
 <p align="center">
-  <a href="https://demo.file-viewer.app/"><img src="docs/public/_media/file-viewer-demo-v3-en.webp" width="920" alt="File Viewer demo showing a DOCX quarterly report, PPTX slideshow, DWFx drawing zoom, and GLB model rotation"></a>
+  <a href="https://73hi.com/preview-any-file-online-free.html"><img src="docs/public/_media/file-viewer-demo-v3-en.webp" width="920" alt="File Viewer demo showing a DOCX quarterly report, PPTX slideshow, DWFx drawing zoom, and GLB model rotation"></a>
 </p>
 <p align="center">⭐ If File Viewer helps you, please <a href="https://github.com/flyfish-dev/file-viewer">star the repo</a>.</p>
 
@@ -46,7 +46,7 @@ For fixes and package versions, see the [changelog](CHANGELOG.md).
 
 ## Live Demo
 
-Open the [live demo](https://73hi.com/preview-any-file-online-free.html) to try a sample, open a local file, or paste a file URL.
+Open the [live demo](https://73hi.com/preview-any-file-online-free.html) to preview files.
 
 [Fox model credits and license](https://demo.file-viewer.app/example/licenses/fox/NOTICE.txt).
 
