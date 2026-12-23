@@ -48,6 +48,8 @@ For fixes and package versions, see the [changelog](CHANGELOG.md).
 
 Open the [live demo](https://demo.file-viewer.app/) to try a sample, open a local file, or paste a file URL.
 
+Example site: [Preview Any File Online Free](https://73hi.com/preview-any-file-online-free.html).
+
 [Fox model credits and license](https://demo.file-viewer.app/example/licenses/fox/NOTICE.txt).
 
 ## Browser Compatibility
